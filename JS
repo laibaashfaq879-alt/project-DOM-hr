@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript DOM</title>
+    <p id="demo"></p>
+
+</head>
+
+<body>
+    <h1 id="demo">WELCOME to codingal</h1>
+
+    <p>Click the button to change the text color of the heading above.</p>
+    <h2>Javascript</h2>
+    <p>this is a paragraph</p>
+    <script>
+        var text = document.getElementById("demo").innerHTML;
+        alert("the first heading is: " + text)
+
+
+    </script>
+    <h1> Validation using JS</h1>
+    <hr>
+    <div class="box">
+        <form id="loginForm">
+            <div class="row">
+                <lable>Email:</lable>
+                <input type="text" id="email" name="email" placeholder="laibaashfaq678@gmail.com">
+            </div>
+            <div class="row">
+                <lable>Password:</lable>
+                <input type="text" id="password" name="password" placeholder="Enter your password">
+            </div>
+            <button type="submit">Login</button>
+    </div>
+    </form>
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript DOM</title>
+
+
+</head>
+
+<body>
+    <h1 id="demo">WELCOME to codingal</h1>
+    <p id="demo"></p>
+    <p id="hour"></p>
+    <p id="greet"></p>
+    <p id="number"></p>
+    <script>
+        var a = 18;
+        var b = 20;
+        var c = 45;
+        var d = null;
+        var e; // undefined variable
+        document.write("a and b are equal: " + (a == b) + "<br>");
+        document.write("b and c are  equal: " + (b == c) + "<br>");
+        document.write("the value of d is :" + d);
+        document.write("<br>");
+        document.write("the value of e is :" + e);
+
+
+        function myFunction() {
+            var greeting;
+            var time = new Date().getHours();
+            if (time < 10) {
+                greeting = "Good morning";
+                document.getElementById("greet").innerHTML = greeting;
+            }
+            else if (time < 20) {
+                greeting = "Good day";
+            }
+            else {
+                greeting = "Good evening";
+            }
+            document.getElementById("greet").innerHTML = greeting;
+            document.getElementById("hour").innerHTML = "Current hour is: " + time;
+        }
+
+        var text = "";
+        var i = 0;
+        while (i < 5) {
+            text += "The number is " + i + "<br>";
+            i++;
+
+        }
+        document.getElementById("number").innerHTML = text;
+
+
+
+
+        myFunction();
+
+    </script>
+</body>
+
+</html>
